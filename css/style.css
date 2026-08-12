@@ -1,0 +1,128 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Geist+Pixel&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Pixels&display=swap');
+*¨ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Geist Pixel", sans-serif;
+    background-color: #cab6cd;
+}
+
+header{
+    background-color: #cfbcdf;
+    font-family: "Jersey 10", sans-serif;
+    justify-content: center;
+}
+
+section{
+    width: 90%;
+    margin: 10px auto;
+    
+}
+
+h3{
+font-family: "Rubik Pixels", system-ui;
+text-align: center;
+}
+
+p{
+    text-align: center;
+    line-height: 150%;
+}
+
+footer{
+    background-color: #ba8f95;
+    color: rgb(0, 0, 0);
+    justify-content: center;
+}
+
+.formulario{
+    width: 60%;
+    margin: 50px auto;
+    padding: 15px;
+}
+
+
+
+
+/* definimos el titulo dentro de la clase formulario */
+.formulario h2{
+    margin-bottom: 20px;
+}
+
+
+
+/* definimos la etiqueta formulario */
+form{
+    text-align: left;
+}
+
+
+
+
+/* definimos las etiquetas que forman parte del formulario */
+input, textarea, select{
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+
+
+/* definimos las clases de los botones del formulario */
+.guardar, .cancelar{
+    width: 100%;
+    font-size: 16px;
+    padding: 12px 20px;
+    margin: 8px 0px;
+    border: none;
+    border-radius: 10px;
+}
+
+.guardar{
+background-color: #ba86c2;
+color: white;
+}
+
+
+
+/* definimos la accion cuando se pasa el mouse sobre el boton guardar */
+.guardar:hover{
+    background-color:#b94bca ;
+}
+
+.cancelar{
+    background-color: #b97fc2;
+    color: white;
+}
+
+
+
+/* definimos la accion cuando se pasa el mouse sobre el boton cancelar */
+
+.cancelar:hover{
+    background-color: #b94bca;
+}
+
+
+
+
+/* enlace entre páginas dentro del header */
+header a{
+    color: #fff;
+    text-decoration: none;
+
+}
+
+
+
+
+/* boton subir */
